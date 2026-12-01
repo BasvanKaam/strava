@@ -1,5 +1,20 @@
 [
   {
+    "id": 21178170104,
+    "name": "Namiddagloop",
+    "type": "Run",
+    "date": "2026-11-30T16:56:23Z",
+    "distance_km": 1.256,
+    "moving_time_s": 792,
+    "elapsed_time_s": 858,
+    "elevation_m": 2.0,
+    "avg_hr": 86.8,
+    "max_hr": 99.0,
+    "kudos": 0,
+    "prs": 0,
+    "achievements": 0
+  },
+  {
     "id": 21177452726,
     "name": "Namiddagloop",
     "type": "Run",
@@ -25,7 +40,7 @@
     "elevation_m": 8.0,
     "avg_hr": 78.6,
     "max_hr": 92.0,
-    "kudos": 3,
+    "kudos": 9,
     "prs": 0,
     "achievements": 0
   },
