@@ -1,7 +1,22 @@
 [
   {
+    "id": 21226793797,
+    "name": "Afternoon walk 👌",
+    "type": "Run",
+    "date": "2026-12-04T15:19:42Z",
+    "distance_km": 3.043,
+    "moving_time_s": 2033,
+    "elapsed_time_s": 2036,
+    "elevation_m": 3.0,
+    "avg_hr": 73.7,
+    "max_hr": 99.0,
+    "kudos": 4,
+    "prs": 0,
+    "achievements": 0
+  },
+  {
     "id": 21188835472,
-    "name": "Middagloop",
+    "name": "Afternoon walk.",
     "type": "Run",
     "date": "2026-12-01T11:24:20Z",
     "distance_km": 6.784,
@@ -16,7 +31,7 @@
   },
   {
     "id": 21178170104,
-    "name": "Namiddagloop",
+    "name": "Afternoon walk.",
     "type": "Run",
     "date": "2026-11-30T16:56:23Z",
     "distance_km": 1.256,
@@ -31,7 +46,7 @@
   },
   {
     "id": 21177452726,
-    "name": "Namiddagloop",
+    "name": "Afternoon walk.",
     "type": "Run",
     "date": "2026-11-30T15:19:43Z",
     "distance_km": 3.118,
@@ -61,7 +76,7 @@
   },
   {
     "id": 21121536674,
-    "name": "Namiddagloop",
+    "name": "Afternoon walk.",
     "type": "Run",
     "date": "2026-11-25T17:11:54Z",
     "distance_km": 2.104,
