@@ -1,7 +1,22 @@
 [
   {
+    "id": 21262596486,
+    "name": "Afternoon walk.",
+    "type": "Run",
+    "date": "2026-12-07T17:03:45Z",
+    "distance_km": 3.243,
+    "moving_time_s": 2131,
+    "elapsed_time_s": 2257,
+    "elevation_m": 7.0,
+    "avg_hr": 79.2,
+    "max_hr": 97.0,
+    "kudos": 6,
+    "prs": 0,
+    "achievements": 0
+  },
+  {
     "id": 21261361696,
-    "name": "Namiddagloop",
+    "name": "Afternoon walk.",
     "type": "Run",
     "date": "2026-12-07T13:10:22Z",
     "distance_km": 3.201,
@@ -10,7 +25,7 @@
     "elevation_m": 13.0,
     "avg_hr": 78.7,
     "max_hr": 98.0,
-    "kudos": 0,
+    "kudos": 5,
     "prs": 0,
     "achievements": 0
   },
