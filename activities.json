@@ -1,5 +1,35 @@
 [
   {
+    "id": 21286397284,
+    "name": "Namiddagloop",
+    "type": "Run",
+    "date": "2026-12-09T15:12:32Z",
+    "distance_km": 3.071,
+    "moving_time_s": 2070,
+    "elapsed_time_s": 2114,
+    "elevation_m": 9.0,
+    "avg_hr": 80.2,
+    "max_hr": 96.0,
+    "kudos": 0,
+    "prs": 0,
+    "achievements": 0
+  },
+  {
+    "id": 21283260029,
+    "name": "Morning walk.",
+    "type": "Run",
+    "date": "2026-12-09T09:05:54Z",
+    "distance_km": 6.164,
+    "moving_time_s": 4315,
+    "elapsed_time_s": 5721,
+    "elevation_m": 26.0,
+    "avg_hr": 82.1,
+    "max_hr": 100.0,
+    "kudos": 1,
+    "prs": 0,
+    "achievements": 0
+  },
+  {
     "id": 21270621764,
     "name": "Morning walk.",
     "type": "Run",
@@ -10,7 +40,7 @@
     "elevation_m": 6.0,
     "avg_hr": 76.3,
     "max_hr": 100.0,
-    "kudos": 8,
+    "kudos": 9,
     "prs": 0,
     "achievements": 0
   },
