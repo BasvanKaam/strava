@@ -1,7 +1,7 @@
 [
   {
     "id": 21410491716,
-    "name": "Namiddagloop",
+    "name": "Afternoon walk.",
     "type": "Run",
     "date": "2026-12-20T13:43:30Z",
     "distance_km": 6.071,
@@ -10,7 +10,7 @@
     "elevation_m": 18.0,
     "avg_hr": 69.8,
     "max_hr": 96.0,
-    "kudos": 0,
+    "kudos": 1,
     "prs": 0,
     "achievements": 0
   },
