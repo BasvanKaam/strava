@@ -1,5 +1,35 @@
 [
   {
+    "id": 21510227336,
+    "name": "Wintermarkt 🥩 🎄 🎁",
+    "type": "Run",
+    "date": "2026-12-29T14:26:11Z",
+    "distance_km": 3.626,
+    "moving_time_s": 2534,
+    "elapsed_time_s": 3898,
+    "elevation_m": 22.0,
+    "avg_hr": 82.3,
+    "max_hr": 103.0,
+    "kudos": 6,
+    "prs": 1,
+    "achievements": 1
+  },
+  {
+    "id": 21508824225,
+    "name": "Texel walk 👌 🎄",
+    "type": "Run",
+    "date": "2026-12-29T11:55:42Z",
+    "distance_km": 11.347,
+    "moving_time_s": 6475,
+    "elapsed_time_s": 6587,
+    "elevation_m": 121.0,
+    "avg_hr": 103.5,
+    "max_hr": 156.0,
+    "kudos": 11,
+    "prs": 0,
+    "achievements": 2
+  },
+  {
     "id": 21496924300,
     "name": "De Koog 🎄 👌",
     "type": "Run",
@@ -10,7 +40,7 @@
     "elevation_m": 18.0,
     "avg_hr": 73.0,
     "max_hr": 99.0,
-    "kudos": 7,
+    "kudos": 10,
     "prs": 0,
     "achievements": 0
   },
