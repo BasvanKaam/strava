@@ -1,5 +1,20 @@
 [
   {
+    "id": 21558610799,
+    "name": "Snooker training  ✅  Walk  ✅  Dummbel and core training  ✅",
+    "type": "Run",
+    "date": "2027-01-02T15:50:20Z",
+    "distance_km": 3.445,
+    "moving_time_s": 2224,
+    "elapsed_time_s": 2302,
+    "elevation_m": 4.0,
+    "avg_hr": 81.1,
+    "max_hr": 103.0,
+    "kudos": 5,
+    "prs": 0,
+    "achievements": 0
+  },
+  {
     "id": 21522473290,
     "name": "Sightseeing and stuff... 🍻",
     "type": "Run",
